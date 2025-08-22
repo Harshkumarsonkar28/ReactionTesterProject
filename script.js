@@ -45,7 +45,7 @@ movebox()
 document.getElementById("shape").addEventListener('click',function(){
     document.getElementById("shape").style.display= "none";
     let endtime  = new Date().getTime();
-    let totaltime = (endtime-starttime)/1000;
-    alert(totaltime);
+    let totaltime = (endtime-starttime)/1000 ;
+    alert(totaltime +"s");
     movebox()
 })
